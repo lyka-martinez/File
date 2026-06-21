@@ -9,7 +9,7 @@ import './styles/App.css'
  */
 
 const App = () => {
-    const [isLoggedIn, setIsLoggedIn] = useState(true)
+    const [isLoggedIn, setIsLoggedIn] = useState(false)
     const [fade, setFade] = useState<'in' | 'out'>('in')
 
     const handleLogin = () => {
@@ -34,12 +34,12 @@ const App = () => {
         <div
             className={`b-app-container ${fade === 'out' ? 'b-fade-out ' : ''}`}
         >
-            {isLoggedIn ? (
-                <MainPage onLogout={handleLogout} />
-            ) : (
-                <LoginPage onLogin={handleLogin} />
-            )}
-        </div>
+                {isLoggedIn ? (
+                    <MainPage onLogout={handleLogout} />
+                ) : (
+                    <LoginPage onLogin={handleLogin} />
+                )}
+            </div>
     )
 }
 
