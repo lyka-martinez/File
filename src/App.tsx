@@ -34,12 +34,12 @@ const App = () => {
         <div
             className={`b-app-container ${fade === 'out' ? 'b-fade-out ' : ''}`}
         >
-                {isLoggedIn ? (
-                    <MainPage onLogout={handleLogout} />
-                ) : (
-                    <LoginPage onLogin={handleLogin} />
-                )}
-            </div>
+            {isLoggedIn ? (
+                <MainPage onLogout={handleLogout} />
+            ) : (
+                <LoginPage onLogin={handleLogin} />
+            )}
+        </div>
     )
 }
 
